@@ -1,0 +1,13 @@
+object LeapYear {
+
+  def main(args: Array[String]): Unit = {
+
+    val year = 2024
+
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) {
+      println(year + " is a Leap Year")
+    } else {
+      println(year + " is Not a Leap Year")
+    }
+  }
+}
